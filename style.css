@@ -1,0 +1,170 @@
+ .nnn{
+    width: 300px;
+    height: 200px;
+    
+    margin: 200px; ;
+    padding: 20px; ;
+    
+ }  
+
+.nnn img{
+     width: 250px;
+     height: 250px; 
+     border: 4px solid black;
+     margin: 2px;
+     padding: 6px;
+     border-radius: 16px 0 0 0;  
+}
+
+.hhh {
+   width: 300px;
+   height: 300px;
+
+   margin: 200px;
+   padding: 20px;
+}
+
+.hhh img{
+   width: 250px;
+   height: 250px;
+   border: 4px dotted black;
+   border-radius: 16px 0 0 0;
+   margin: 1px 1000px  ;
+   padding: 6px;
+}
+
+.jjj{
+   width: 250px;
+   padding: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}  
+
+.jjj img {
+   width: 250px;
+   height: 250px;
+   border: 4px double black;
+   border-radius: 16px 16px 0 0;
+   padding: 6px;
+   margin: 3px;
+}
+
+.lll{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.lll img{
+   width: 250px;
+   height: 250px;
+   border: 4px solid black;
+   border-radius: 16px 16px 16px 16px ;
+   padding: 6px;
+   margin: 1px 500px;
+
+}
+
+.ppp{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.ppp img{
+   width: 250px;
+   height: 250px;
+   border: 4px dotted black;
+   border-radius: 16px 16px 16px 0;
+   padding: 6px;
+   margin: 3px;
+}
+ 
+.ooo{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.ooo img{
+   width: 250px;
+   height: 250px;
+   border: 4px double black;
+   border-radius: 16px 16px 0 0;
+   padding: 6px;
+   margin: 1px 1000px;
+}
+
+.ttt{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.ttt img{
+   width: 250px;
+   height: 250px;
+   border: 4px solid black;
+   border-radius: 16px 0 0 0;
+   padding: 6px;
+   margin: 3px;
+}
+
+.sss{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.sss img {
+   width: 250px;
+   height: 250px;
+   border: 4px dotted black;
+   border-radius: 16px 16px 16px 16px;
+   padding: 6px;
+   margin: 1px 1000px;
+}
+
+.rrr{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.rrr img{
+    width: 250px;
+   height: 250px;
+   border: 4px double black;
+   padding: 6px;
+   margin: 3px;
+}
+
+.ddd{
+   width: 250px;
+   height: 250px;
+
+   margin: 200px;
+   padding: 200px;
+}
+
+.ddd img{
+   width: 250px;
+   height: 250px;
+   border: 4px solid black;
+   border-radius: 16px 16px 16px 0;
+   padding: 6px;
+   margin: 1px 1000px;  
+}
